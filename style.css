@@ -165,7 +165,14 @@ footer {
 	border: 2.5px solid var(--border);
 }
 
-footer a {
+footer ul {
+	list-style: none;
+	display: flex;
+	flex-direction: row;
+	gap: 10px;
+}
+
+footer li a {
 	text-decoration: none;
 	color: antiquewhite;
 	font-size: large;
