@@ -1,4 +1,4 @@
-/*	UNIVERSAL, HTML & BODY	*/
+/*	UNIVERSAL, :ROOT, A:FOCUS-VISIBLE, HTML & BODY	*/
 * {
 	box-sizing: border-box;
 	padding: 0;
@@ -144,6 +144,7 @@ main .s1 img {
 	display: flex;
 	flex-wrap: wrap;
 	justify-content: center;
+	padding: 0 20px;
 	gap: 10px;
 }
 
@@ -154,6 +155,25 @@ main .s1 img {
 	background-color: var(--bg-card);
 	border-radius: 7.5px;
 	transition: all 0.3s ease;
+}
+
+.s1 #sub-contact .card{
+	display: flex;
+	flex-direction: column;
+}
+.s1 .card li a {
+	display: flex;
+	text-decoration: none;
+	border-radius: 25px;
+	color: var(--text);
+	gap: 10px;
+	padding: 8px 5px;
+	transition: all 0.3s ease;
+}
+
+.s1 .card li a:hover {
+	color: var(--bg);
+	background-color: var(--blue);
 }
 
 /*Download CV button*/
@@ -211,13 +231,26 @@ main .s2 h2 {
 
 .s2 div.title + blockquote {
 	display: flex;
+	position: relative;
 	flex-direction: column;
 	justify-content: center;
 	align-items: center;
-	border-left: 5px solid var(--cyan);
-	border-radius: 2px;
+	text-align: center;
+	border-left: none;
+	margin: 25px 0 15px;
+	padding: 20px 25px;
 }
 
+.s2 div.title + blockquote::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 20%;
+	width: 5px;
+	height: 65%;
+	background-color: var(--cyan);
+	border-radius: 50px;
+}
 .s2 blockquote + p {
 	padding: 15px 20px;
 }
@@ -238,7 +271,6 @@ main .s2 h2 {
 	color: var(--text);
 	line-height: 1.5;
 }
-
 
 /*	FOOTER	*/
 footer {
@@ -278,6 +310,7 @@ footer .title h2 {
 	color: var(--blue);
 	border-bottom: 2.5px solid var(--border);
 }
+
 footer ul li a {
 	text-decoration: none;
 	color: var(--orange);
@@ -307,7 +340,7 @@ main {
 	right: 5px;
 	display: flex;
 	flex-direction: column;
-	gap: 5px;
+	gap: 10px;
 	z-index: 10;
 }
 
@@ -379,6 +412,10 @@ main {
 @media (max-width: 600px) {
 	body {
 		padding: 10px;
+	}
+
+	#sc-btn {
+		gap: 15px;
 	}
 
 	#sc-btn a {
