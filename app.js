@@ -1,7 +1,3 @@
-/*
-	** ADAPTATION: Mon AMI Aro **
-*/
-
 const cvBtn		= document.getElementById("cv-dwn");
 const root		= document.documentElement;
 const themeBtn	= document.getElementById("theme-btn");
