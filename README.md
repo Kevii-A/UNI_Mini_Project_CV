@@ -1,4 +1,4 @@
-# UNI_Mini_Project_CV
+# UNI_Mini_Project_1
 
 A personal CV website built with **HTML5** and **CSS3** as part of an academic mini-project.
 

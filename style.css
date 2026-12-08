@@ -603,19 +603,15 @@ main {
 }
 /*	ANIMATION	(Card-containers to be animated, and suchs.)*/
 
-@property --angle {
-  syntax: "<angle>";
-  initial-value: 0deg;
-  inherits: false;
-}
-
 main li {
+	--li-bg: var(--bg-dark);
 	border: 2px solid transparent;
 	border-radius: 8px;
 	background:
-		linear-gradient(var(--bg-dark) 0 0) padding-box,
-		conic-gradient(from var(--angle), var(--blue), var(--cyan), var(--purple), var(--bg-dark), var(--blue)) border-box;
-	animation: shining 3s linear infinite;
+		linear-gradient(var(--li-bg) 0 0) padding-box,
+		linear-gradient(90deg, var(--blue), var(--cyan), var(--purple), var(--blue)) border-box;
+	background-size: 100% 100%, 200% 100%;
+	animation: shining 1s linear infinite;
 	transition: box-shadow 0.3s ease;
 }
 
@@ -625,7 +621,7 @@ main li:hover {
 
 @keyframes shining {
 	to {
-		--angle: 360deg;
+		background-position: 0 0, 200% 0;
 	}
 }
 
