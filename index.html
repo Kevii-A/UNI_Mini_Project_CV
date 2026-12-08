@@ -12,11 +12,12 @@
 		<a href="#" aria-label="Haut de page">&uarr;</a>
 		<a href="#down" aria-label="Bas de page">&darr;</a>
 	</div>
+
 	<header>
-		<h1>Curriculum Vitae</h1>
-		<nav>
-			<ul>
-				<li><a href="#">Accueil</a></li>
+	<h1>Curriculum Vitae</h1>
+	<div id="menu-panel">
+		<nav id="navbar">
+			<ul id="nav-link">
 				<li><a href="#profil">&Agrave; propos</a></li>
 				<li><a href="#formations">Formations</a></li>
 				<li><a href="#competences">Comp&eacute;tences</a></li>
@@ -24,13 +25,22 @@
 				<li><a href="#contact">Contact</a></li>
 			</ul>
 		</nav>
-	</header>
+		<div id="tools">
+			<button id="theme-btn" type="button" aria-label="Passer en mode clair">
+				<i class="fa-solid fa-sun" aria-hidden="true"></i>
+			</button>
+		</div>
+	</div>
+	<button id="menu" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-panel">
+		<i class="fa-solid fa-bars" aria-hidden="true"></i>
+	</button>
+</header>
 
 	<main>
 		<section class="s1">
 			<img src="./assets/CV.jpg" alt="Ma photo" />
 			<h2><span id="nom">ANDRIANTSOA</span> <br />Aromanjaka Anjara Kevin</h2>
-			<p id="Work">D&eacute;veloppeur en Informatique</p>
+			<p id="Work">Ing&eacute;nieur syst&egrave;me et kernel</p>
 			<p>
 				&Eacute;tudiant en &Eacute;l&eacute;ctronique, Syst&egrave;mes informatiques et Intelligence Artificielle (ESIIA)
 			</p>
@@ -76,7 +86,7 @@
 					<li>&Eacute;ch&egrave;cs</li>
 				</ul>
 			</div>
-			<a id="cv-dwn" href="./assets/CV.pdf" download>T&eacute;l&eacute;charger le CV</a>
+			<a id="cv-dwn" href="./assets/CV-dark.pdf" download="CV_Kevin-Andriantsoa.pdf">T&eacute;l&eacute;charger le CV(.pdf)</a>
 		</section>
 		<section class="s2">
 			<div class="title">
@@ -85,7 +95,7 @@
 			<blockquote>
 				<p>« Les paroles ne co&ucirc;tent rien. Montrez-moi le code. »</p>
 				&mdash;
-				<cite>Linus Trovalds</cite>
+				<cite>Linus Torvalds</cite>
 			</blockquote>
 			<p>	Je suis &eacute;tudiant chercheur en &eacute;lectronique, r&eacute;seau informatique et en cybers&eacute;curit&eacute;. J'aspire &agrave; aff&ucirc;ter mes comp&eacute;tences dans le domaine de l'informatique et toutes ses sp&eacute;cialit&eacute;es. J'&eacute;tudie actuellement l'ing&eacute;nierie LLM pour concevoir des outils d'automatisation des t&acirc;ches de programmation.</p>
 			<div class="title">
@@ -131,5 +141,7 @@
 			<li><a href="geo:-18.9137,47.5361">Localisation: Antananarivo, Madagascar</a></li>
 		</ul>
 	</footer>
+
+	<script src="app.js"></script>
 </body>
 </html>
