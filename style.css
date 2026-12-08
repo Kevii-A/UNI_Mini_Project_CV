@@ -92,17 +92,19 @@ main {
 	display: flex;
 	flex-direction: column;
 	align-items: center;
-	gap: 20px
-	
+	gap: 20px;
 }
+
 #nom {
 	color: var(--purple);
 }
+
 main .s1 img {
 	width: 200px;
 	max-width: 80%;
 	aspect-ratio: 1/1;
 	object-fit: cover;
+	object-position: center 2.5%;
 	border-radius: 50%;
 	border: 3px solid var(--purple);
 }
@@ -201,7 +203,6 @@ main .s1 img {
 /*s2*/
 main .s2 h2 {
 	color: var(--blue);
-	border-bottom: 2.5px solid var(--border);
 	padding-bottom: 5px;
 	width: fit-content;
 }
@@ -224,6 +225,7 @@ main .s2 h2 {
 
 .s2 .title {
 	display: flex;
+	align-self: center;
 	flex-direction: column;
 	justify-content: center;
 	align-items: center;
@@ -308,7 +310,6 @@ footer .title h2::before {
 
 footer .title h2 {
 	color: var(--blue);
-	border-bottom: 2.5px solid var(--border);
 }
 
 footer ul li a {
@@ -318,6 +319,10 @@ footer ul li a {
 	transition: all 0.3s ease;
 }
 
+footer ul li a:hover {
+	color: conic-gradient(from var(--angle), var(--blue), var(--cyan), var(--purple), var(--bg-dark), var(--blue)) border-box;
+}
+
 footer ul li a:active {
 	border-radius: 25px;
 	padding: 5px;
@@ -325,6 +330,28 @@ footer ul li a:active {
 }
 
 /*	SPECIAL	*/
+
+.title {
+	position: relative;
+	width: fit-content;
+}
+
+.title::after {
+	content: "";
+	position: absolute;
+	left: 50%;
+	bottom: 0;
+	width: 0;
+	height: 2px;
+	background: currentColor;
+	transform: translateX(-50%);
+	transition: width 0.3s ease;
+}
+
+.title:hover::after {
+	width: 100%;
+}
+
 header, footer, main {
 	border-radius: 20px;
 }
@@ -490,3 +517,29 @@ main {
 	}
 }
 /*	ANIMATION	(Card-containers to be animated, and suchs.)*/
+
+@property --angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+main li {
+	border: 2px solid transparent;
+	border-radius: 8px;
+	background:
+		linear-gradient(var(--bg-dark) 0 0) padding-box,
+		conic-gradient(from var(--angle), var(--blue), var(--cyan), var(--purple), var(--bg-dark), var(--blue)) border-box;
+	animation: shining 3s linear infinite;
+	transition: box-shadow 0.3s ease;
+}
+
+main li:hover {
+	box-shadow: 0 0 12px var(--border);
+}
+
+@keyframes shining {
+	to {
+		--angle: 360deg;
+	}
+}
